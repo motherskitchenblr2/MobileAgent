@@ -77,7 +77,7 @@ pycocotools==2.0.8
 pycparser==2.22
 pycryptodome==3.20.0
 PyGetWindow==0.0.9
-Pygments==2.18.0
+Pygments==2.20.0
 PyMsgBox==1.0.9
 pynput==1.7.7
 pyobjc-core==10.3.1
